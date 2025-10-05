@@ -1,0 +1,64 @@
+            {/* <section>
+            <div className="flex justify-between items-center mb-1">
+                         {" "}
+              <h3
+                className="text-xl font-bold"
+                style={{ color: COLOR_ACCENT_GRAY }}
+              >
+                              SCENE:{" "}
+                {sceneState.replace(/_/g, " ").toUpperCase()}           {" "}
+              </h3>
+                         {" "}
+              <div className="text-sm font-medium text-gray-500">
+                              Explorer: {userName}           {" "}
+              </div>
+                       {" "}
+            </div>
+                   
+            <p className="text-base text-gray-900">
+                          {getSceneNarrative()}         {" "}
+            </p>
+                    
+            {currentDialogue && (
+              <div
+                className={`text-gray-800 text-sm italic border-l-4 border-gray-500 pl-3 py-1 bg-gray-100/50 rounded`}
+              >
+                              <span className="font-semibold">NARRATING:</span>{" "}
+                "{currentDialogue}"            {" "}
+              </div>
+            )}
+           
+            <div className="flex gap-3 mt-3 items-center pt-2 border-t border-gray-300">
+                          {/* Main Action Button */}           {" "}
+              <button
+                onClick={handleActionButton}
+                className={`px-6 py-3 rounded-xl font-bold transition-all transform hover:scale-[1.02] ${
+                  sceneState === "repair_game"
+                    ? "bg-black text-white shadow-md shadow-gray-500/40 hover:bg-gray-800"
+                    : `bg-gray-800 text-white shadow-md shadow-gray-500/40 hover:bg-black`
+                }`}
+              >
+                              {getNextButtonText()}           {" "}
+              </button>
+                          {/* Narrate Button */}           {" "}
+              {sceneState !== "final" && (
+                <button
+                  onClick={() => say(getSceneNarrative())}
+                  className="px-4 py-3 bg-gray-300 rounded-xl text-black/80 hover:bg-gray-400 transition-colors"
+                  disabled={!!currentDialogue}
+                >
+                                  <span className="mr-2">🔊</span> Read Aloud  
+                             {" "}
+                </button>
+              )}
+                          {/* More Info Popups */}           {" "}
+              <button
+                onClick={() => openInspect("Space Weather — Real Data")}
+                className="px-4 py-3 bg-gray-300 rounded-xl text-black/80 hover:bg-gray-400 transition-colors"
+              >
+                              <span className="mr-1">💡</span> More Info        
+                   {" "}
+              </button>
+                       {" "}
+            </div>
+            </section> */}
